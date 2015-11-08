@@ -1,4 +1,4 @@
-At an event like Hardrock, split times will come in batches from one aid station at a time. In my dreams, the dialog sounds something like this:
+At an event like Hardrock, split times will come in batches from one aid station at a time. The dialog might sound something like this:
 
 “Silverton, this is Putnam.”
 
