@@ -1,0 +1,9 @@
+1. OST Master Database: The big file with historic data, available for public query, lives on aws.
+
+2. Read-only Subsets of OST Master Database: Custom subset created when an RD creates a new event for OST Live. Contains relevant participant and course data and historic course split times. Lives on aws, or in offline event cases, can live on laptop or desktop machines; available to LAN.
+
+3. Event Databases: Created when an event organizer creates a new event for OST Live. Contains event information, course and split information, and (once the event gets underway) effort and split time data. Also contains pacer information, an operator username/password table, and comment fields for split stations and participants. Lives on race-day laptop or desktop machines. All information available to event LAN. Split time information available to public via live reporting website and/or query page.
+
+4. Provisional data caches: These can live locally on the computer that is used for data entry, but maybe they should post to a single master computer on the LAN. Maybe limit these to 50-ish lines of data? Manually reported batches will be much smaller than 50, but packet radio batches could be relatively large. We need to think about how the provisional cache data will work into error checking. Probably just do a second error check immediately before committing data to the Event database (request lock; error check against event database; post to event database; unlock).
+
+5. Backups: #2 and #3 should be backed up periodically, to a remote server and a local thumb drive if event HQ has web access, or to just a thumb drive if no web access is available. #4 should possibly be backed up also.
