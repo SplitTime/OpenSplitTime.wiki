@@ -1,1 +1,1 @@
-[OST Live](/wiki/User-Description:-OST-Live)
+[OST Live](wiki/User-Description:-OST-Live)
