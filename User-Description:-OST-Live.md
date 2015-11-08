@@ -1,1 +1,1 @@
-[OST Live](User-Description:-OST-Live)
+[OST Live](/User-Description:-OST-Live)
