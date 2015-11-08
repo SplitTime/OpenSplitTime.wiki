@@ -10,7 +10,7 @@ The final split (i.e., the split with the largest distance_from_start) is consid
 
 ###Split Times
 
-Split times contain indexes out to their related effort and split. The key data field is a time field, and for consistency with distance and elevation data, this is stored as time_from_start, stored in the SQL TIME() format. This data will frequently need to be converted for display purposes to time of day or to individual split times. Storing the data as time_from_start makes it relatively easy to convert in either direction and also makes the data less corruptible than the other two formats.
+Split times contain indexes out to their related effort and split. The key data field is a time field, and for consistency with distance and elevation data, this is stored as time_from_start, stored in the SQL TIME format. This data will frequently need to be converted for display purposes to time of day or to individual split times. Storing the data as time_from_start makes it relatively easy to convert in either direction and also makes the data less corruptible than the other two formats.
 
 Because distance, elevation, and time data are all stored using a consistent "from_start" methodology, we can perform intuitive calculations such as miles/hour or vertical feet/mile on the cumulative splits. By netting out information from a prior split, we can calculate these ratios on individual splits as well.
 
