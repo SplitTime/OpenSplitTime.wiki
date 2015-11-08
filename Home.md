@@ -13,4 +13,4 @@ The second facet, live.opensplittime.org, or OST Live, will be a fast and flexib
 
 [Descriptive User Experience](/SplitTime/OpenSplitTime/wiki/Descriptive-User-Experience)
 
-[Databases](/SplitTime/OpenSplitTime/wiki/Databases)
+[Data Topics](/SplitTime/OpenSplitTime/wiki/Data-Topics)
