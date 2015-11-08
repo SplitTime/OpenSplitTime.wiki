@@ -6,3 +6,4 @@ EO now enters the event date. If the date is in the past, that's an indication t
 
 EO now enters the course name. Like event name, this should be constantly checked against existing course names, or maybe a list of existing courses should be suggested (with a "New Course" button available). It's very important to get EO's to use existing courses wherever possible, as this will enable the comparison features with past course data both during and after the event.
 
+[More to come.]
